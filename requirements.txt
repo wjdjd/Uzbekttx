@@ -1,0 +1,6 @@
+onnxruntime
+numpy
+soundfile
+tqdm
+python-telegram-bot
+requests
